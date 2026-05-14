@@ -1,2 +1,45 @@
-# coffee-weather-affluence-prediction
-Notebook pédagogique de science des données utilisant Python et la régression linéaire pour analyser et prédire l’affluence d’un café selon le jour de la semaine et la météo.
+# Prévision de l’affluence d’un café avec Python
+
+## Présentation du projet
+
+Ce projet est un notebook pédagogique de science des données consacré à la prévision de l’affluence dans un café à partir de variables simples comme le jour de la semaine, la météo et la température.
+
+L’objectif est de montrer, de manière progressive et didactique, comment transformer une question métier en problème de régression avec Python. Le notebook illustre aussi une leçon importante en science des données : le choix de la bonne granularité d’analyse peut changer complètement la pertinence d’un modèle.
+
+Le projet utilise le dataset Kaggle `Global Coffee Sales vs Weather & Dynamic Pricing`, chargé avec `kagglehub`, afin d’analyser la relation entre les ventes de cafés, les conditions météorologiques et le comportement des clients.
+
+## Objectif
+
+Le projet répond à la question suivante :
+
+> Peut-on prédire l’affluence d’un café en fonction du jour de la semaine et de la météo ?
+
+Le notebook vise à expliquer :
+
+- comment importer un dataset réel depuis Kaggle ;
+- comment préparer des données commerciales pour une analyse prédictive ;
+- comment convertir des variables catégorielles en variables numériques ;
+- comment entraîner un modèle de régression linéaire ;
+- comment évaluer un modèle avec la MAE et le R² ;
+- pourquoi une analyse au niveau transactionnel peut être insuffisante ;
+- comment l’agrégation quotidienne améliore la lecture métier des données.
+
+## Contexte
+
+Dans un café, l’affluence ne dépend pas uniquement du hasard. Elle peut varier selon plusieurs facteurs :
+
+- le jour de la semaine ;
+- les conditions météorologiques ;
+- la température ;
+- les habitudes de consommation ;
+- la période de la journée ;
+- les comportements collectifs des clients.
+
+À partir de ces éléments, le projet cherche à construire un modèle simple capable d’estimer l’affluence observée. L’objectif n’est pas de produire une prévision commerciale parfaite, mais de démontrer une démarche claire de science des données, depuis le chargement des données jusqu’à l’interprétation des résultats.
+
+## Source des données
+
+Le projet utilise le dataset Kaggle :
+
+```text
+Global Coffee Sales vs Weather & Dynamic Pricing
