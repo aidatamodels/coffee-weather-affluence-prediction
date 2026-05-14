@@ -37,6 +37,24 @@ Dans un café, l’affluence ne dépend pas uniquement du hasard. Elle peut vari
 
 À partir de ces éléments, le projet cherche à construire un modèle simple capable d’estimer l’affluence observée. L’objectif n’est pas de produire une prévision commerciale parfaite, mais de démontrer une démarche claire de science des données, depuis le chargement des données jusqu’à l’interprétation des résultats.
 
+## Licence
+
+Ce projet est distribué sous licence MIT.
+
+La licence MIT autorise l’utilisation, la modification, la distribution et la réutilisation du code, à condition de conserver l’avis de copyright et le texte de la licence.
+
+Voir le fichier [LICENSE](LICENSE) pour plus de détails.
+
+Cette licence s’applique au code source du projet. Les données externes utilisées restent soumises aux conditions d’utilisation de leur source d’origine, notamment Kaggle.
+
+## Auteur
+
+Projet développé par `aidatamodels`.
+
+Ce projet s’inscrit dans une démarche pédagogique de science des données, d’apprentissage automatique et de vulgarisation avec Python.
+
+Il vise à montrer comment transformer une question métier simple — prévoir l’affluence d’un café selon la météo et le jour de la semaine — en une analyse structurée avec préparation des données, modélisation, évaluation et interprétation des résultats.
+
 ## Source des données
 
 Le projet utilise le dataset Kaggle :
